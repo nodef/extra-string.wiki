@@ -41,3 +41,19 @@ Case.of('Hello there, Bob!', ['Bob']) -> 'sentence'
 Case.flip('FlipMe')     -> 'fLIPmE'
 Case.flip('TEST THIS!') -> 'test this!'
 Case.random('Hello!')   -> 'hElLO!'
+
+
+LODASH
+_.camelCase
+_.kebabCase
+_.upperCase
+_.lowerCase
+_.startCase
+_.snakeCase
+_.upperFirst
+_.lowerFirst
+_.toLower
+_.toUpper
+
+https://github.com/sindresorhus/slugify
+https://github.com/simov/slugify
